@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Happy Birthday Paps</title>
+  <meta name="description" content="We love you Paps, Dad, and Pa.">
+  <link rel="stylesheet" href="./styles.css">
+</head>
+
+<body>
+  <canvas id="spaceBg" aria-hidden="true"></canvas>
+  <div class="noise" aria-hidden="true"></div>
+
+  <main class="page">
+    <section class="hero-stage reveal is-visible">
+      <div class="copy-column" id="copyColumn">
+        <p class="eyebrow">Birthday tribute for the dad we call Paps, Dad, and Pa</p>
+        <h1>Happy Birthday Paps, Dad, and Pa.</h1>
+        <p class="intro">We love you paps very much.</p>
+
+        <div class="name-row" aria-label="What we call you">
+          <span>Paps</span>
+          <span>Dad</span>
+          <span>Pa</span>
+        </div>
+
+        <div class="focus-copy">
+          <p class="active-label" id="activeLabel">Opening Memory</p>
+          <h2 id="activeTitle">The Steady Center</h2>
+          <p class="active-copy" id="activeCopy">
+            The best part of every room is the way you make it feel like home. You are the steady
+            center we gather around.
+          </p>
+          <p class="active-note" id="activeNote">
+            Tap a photo on the right or drag the image space gently to shift the perspective.
+          </p>
+        </div>
+
+        <div class="control-row">
+          <button class="action primary" id="nextMemory" type="button">Next memory</button>
+          <button class="action secondary" id="toggleMotion" type="button" aria-pressed="false">Pause motion</button>
+        </div>
+
+        <div class="meta-row">
+          <span class="pill" id="memoryCount">01 / 04</span>
+          <span class="pill">Words left, memories right</span>
+        </div>
+      </div>
+
+      <div class="visual-column glass" id="visualStage">
+        <div class="visual-label" aria-hidden="true">
+          <span>Memory Space</span>
+          <span>Tap or drag</span>
+        </div>
+
+        <div class="visual-fog" aria-hidden="true"></div>
+
+        <button class="photo-card glass is-active" data-index="0" type="button" aria-label="Open memory one">
+          <img src="./1.jpg" alt="Family gathered together smiling for a group photo.">
+          <div class="photo-copy">
+            <p class="photo-label">Opening Memory</p>
+            <h3>The Steady Center</h3>
+          </div>
+        </button>
+
+        <button class="photo-card glass" data-index="1" type="button" aria-label="Open memory two">
+          <img src="./2.jpg" alt="Family smiling together indoors from an elevated angle.">
+          <div class="photo-copy">
+            <p class="photo-label">Family Light</p>
+            <h3>Joy Around You</h3>
+          </div>
+        </button>
+
+        <button class="photo-card glass" data-index="2" type="button" aria-label="Open memory three">
+          <img src="./3.jpg" alt="A couple standing together outdoors and smiling.">
+          <div class="photo-copy">
+            <p class="photo-label">Portrait Memory</p>
+            <h3>Love You Built</h3>
+          </div>
+        </button>
+
+        <button class="photo-card glass" data-index="3" type="button" aria-label="Open memory four">
+          <img src="./4.jpg" alt="A couple embracing together in a swimming pool.">
+          <div class="photo-copy">
+            <p class="photo-label">Quiet Memory</p>
+            <h3>A Soft Moment</h3>
+          </div>
+        </button>
+
+        <div class="visual-hint glass" aria-hidden="true">
+          <span>Tap a photo</span>
+          <span>Drag the scene</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="closing reveal">
+      <div class="closing-card glass">
+        <p class="closing-label">Closing Note</p>
+        <h2>Happy Birthday to the man we call Paps, Dad, and Pa.</h2>
+        <p>
+          This little space is only one way of saying it, but it says the important part clearly:
+          you are deeply loved, and we are grateful to call you our dad.
+        </p>
+      </div>
+    </section>
+  </main>
+
+  <script src="./three.min.js"></script>
+  <script src="./script.js"></script>
+</body>
+
+</html>
